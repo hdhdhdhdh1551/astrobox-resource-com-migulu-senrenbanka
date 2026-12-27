@@ -1,209 +1,273 @@
 {
-  "item": {
-    "id": "com.migulu.senrenbanka",
-    "restype": "quick_app",
-    "name": "千恋万花",
-    "description": "我把《千恋万花》搬到了小米手环和手表上。剧本是完整的，共通线和各角色线都能玩，平时看的时候可以存档、加书签，也可以快进；这次还带了云存档，配合导入器插件或 CGImporter 登录同一账号，就能把存档备份到云端，换手环也能恢复。\n\n不想看成人片段的话，打开内容屏蔽就会跳过；立绘也能在设置里隐藏。手环、胶囊屏、圆表和红米手表我都单独做了包，AstroBox 会按你的机型自动选，不用自己挑。\n\n包里的成人图我已经删掉了。剩下的 CG 可以用插件页的「千恋万花导入器（无H版）」补，导入器里同样没有成人图。先装游戏，再装导入器打开同步就行。\n\n这作本身有成人向剧情文本，所以我标了 NSFW。玩的时候遇到问题，来 QQ 群 590248751 找我。",
-    "preview": [
-      "media/41052.png",
-      "media/41053.png",
-      "media/41054.png",
-      "media/41055.png",
-      "media/41056.png",
-      "media/41057.jpg"
-    ],
-    "icon": "media/icon.png",
-    "cover": "media/cover.jpg",
-    "author": [
-      {
-        "name": "bandbbs_2198485",
-        "bindABAccount": true
-      }
-    ]
-  },
-  "links": [],
-  "downloads": {
-    "xmb9p": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-band-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
+ "item": {
+  "id": "com.migulu.senrenbanka",
+  "restype": "quick_app",
+  "name": "千恋万花",
+  "description": "我把《千恋万花》搬到了小米手环和手表上。剧本是完整的，共通线和各角色线都能玩，平时看的时候可以存档、加书签，也可以快进；这次还带了云存档，配合导入器插件或 CGImporter 登录同一账号，就能把存档备份到云端，换手环也能恢复。\n\n不想看成人片段的话，打开内容屏蔽就会跳过；立绘也能在设置里隐藏。手环、胶囊屏、圆表和红米手表我都单独做了包，AstroBox 会按你的机型自动选，不用自己挑。\n\n包里的成人图我已经删掉了。剩下的 CG 可以用插件页的「千恋万花导入器（无H版）」补，导入器里同样没有成人图。先装游戏，再装导入器打开同步就行。\n\n这作本身有成人向剧情文本，所以我标了 NSFW。玩的时候遇到问题，来 QQ 群 590248751 找我。",
+  "preview": [
+   "media/41052.png",
+   "media/41053.png",
+   "media/41054.png",
+   "media/41055.png",
+   "media/41056.png",
+   "media/41057.jpg"
+  ],
+  "icon": "media/icon.png",
+  "cover": "media/cover.jpg",
+  "author": [
+   {
+    "name": "bandbbs_2198485",
+    "bindABAccount": true
+   }
+  ]
+ },
+ "links": [],
+ "downloads": {
+  "xmb9p": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-band-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
     },
-    "xmb10p": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-band-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmb9": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-capsule-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmb10": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-capsule-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmb10nfc": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-capsule-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmb11": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-capsule-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmb11nfc": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-capsule-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmws3": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-round-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmws4": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-round-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmws441": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-round-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmws4xring": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-round-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmws5": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-round-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmws541": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-round-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmrw5": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-rw6-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmrw5xring": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-rw6-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
-    },
-    "xmrw6": {
-      "version": "1.0.6",
-      "file_name": "downloads/com.migulu.senrenbanka.release.1.0.6_code7-rw6-noh-cloudsave.rpk",
-      "versionCode": 7,
-      "updatelogs": [
-        {
-          "version": "1.0.6",
-          "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
-        }
-      ]
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
     }
+   ]
   },
-  "ext": {
-    "nsfw": {
-      "reason": "本作含成人向剧情文本与性暗示内容。"
+  "xmb10p": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-band-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
     },
-    "enableAstroBoxCreatorFeatures": true
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmb9": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmb10": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmb10nfc": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmb11": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmb11nfc": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmws3": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmws4": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmws441": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmws4xring": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmws5": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmws541": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmrw5": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-rw6-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmrw5xring": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-rw6-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
+  },
+  "xmrw6": {
+   "version": "1.0.7",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-rw6-noh-cloudsave.rpk",
+   "versionCode": 8,
+   "updatelogs": [
+    {
+     "version": "1.0.7",
+     "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
+    },
+    {
+     "version": "1.0.6",
+     "content": "首发：千恋万花完整移植，存档书签快进，内容屏蔽可跳过成人片段，新增云存档"
+    }
+   ]
   }
+ },
+ "ext": {
+  "nsfw": {
+   "reason": "本作含成人向剧情文本与性暗示内容。"
+  },
+  "enableAstroBoxCreatorFeatures": true
+ }
 }
