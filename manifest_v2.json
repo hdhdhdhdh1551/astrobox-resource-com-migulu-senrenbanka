@@ -24,10 +24,14 @@
  "links": [],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-band-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-band-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -39,10 +43,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-band-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-band-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -54,10 +62,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -69,10 +81,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -84,10 +100,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -99,10 +119,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -114,10 +138,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-capsule-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -129,10 +157,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-round-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -144,10 +176,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-round-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -159,10 +195,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-round-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -174,10 +214,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-round-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -189,10 +233,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-round-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -204,10 +252,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-round-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-round-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -219,10 +271,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-rw6-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-rw6-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -234,10 +290,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-rw6-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-rw6-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -249,10 +309,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.7",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.7_code8-rw6-noh-cloudsave.rpk",
-   "versionCode": 8,
+   "version": "1.0.8",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-rw6-noh-cloudsave.rpk",
+   "versionCode": 9,
    "updatelogs": [
+    {
+     "version": "1.0.8",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.7",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
