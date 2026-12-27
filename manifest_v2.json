@@ -7,7 +7,9 @@
   "preview": [
    "media/preview1.jpg",
    "media/preview2.jpg",
-   "media/preview3.jpg"
+   "media/preview3.jpg",
+   "media/preview4.jpg",
+   "media/preview5.jpg"
   ],
   "icon": "media/icon.png",
   "cover": "media/cover.jpg",
