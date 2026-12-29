@@ -62,10 +62,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
-   "versionCode": 9,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.10_code11-capsule-noh-cloudsave.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.8",
      "content": "修复上一版更新后无法打开的问题"
@@ -81,10 +85,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
-   "versionCode": 9,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.10_code11-capsule-noh-cloudsave.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.8",
      "content": "修复上一版更新后无法打开的问题"
@@ -100,10 +108,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
-   "versionCode": 9,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.10_code11-capsule-noh-cloudsave.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.8",
      "content": "修复上一版更新后无法打开的问题"
@@ -119,10 +131,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
-   "versionCode": 9,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.10_code11-capsule-noh-cloudsave.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.8",
      "content": "修复上一版更新后无法打开的问题"
@@ -138,10 +154,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.8",
-   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.8_code9-capsule-noh-cloudsave.rpk",
-   "versionCode": 9,
+   "version": "1.0.10",
+   "file_name": "downloads/com.migulu.senrenbanka.release.1.0.10_code11-capsule-noh-cloudsave.rpk",
+   "versionCode": 11,
    "updatelogs": [
+    {
+     "version": "1.0.10",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.8",
      "content": "修复上一版更新后无法打开的问题"
